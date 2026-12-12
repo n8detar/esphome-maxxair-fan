@@ -4,6 +4,7 @@ esphome:
   name: ci-maxxair-fan
   devices:
     - id: ci_device
+      relation: via
       name: CI MaxxAir Fan
 
 esp32:
